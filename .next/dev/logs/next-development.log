@@ -1,5 +1,5 @@
-{"timestamp":"00:00:01.305","source":"Server","level":"LOG","message":"- Experiments (use with caution):"}
-{"timestamp":"00:00:01.305","source":"Server","level":"LOG","message":"  ? serverComponentsExternalPackages (invalid experimental key)"}
-{"timestamp":"00:00:01.306","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:07.861","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:00:07.915","source":"Browser","level":"LOG","message":"WARNING:Found both blacklist and siteRules — using siteRules"}
+{"timestamp":"00:00:01.194","source":"Server","level":"LOG","message":"- Experiments (use with caution):"}
+{"timestamp":"00:00:01.194","source":"Server","level":"LOG","message":"  ? serverComponentsExternalPackages (invalid experimental key)"}
+{"timestamp":"00:00:01.194","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:05.086","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:05.140","source":"Browser","level":"LOG","message":"WARNING:Found both blacklist and siteRules — using siteRules"}
