@@ -1,0 +1,42 @@
+{
+  "version": 3,
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/05ty_0sauyel._.js",
+        "server/edge/chunks/[root-of-the-server]__0.m1dkz._.js",
+        "server/edge/chunks/0sg2_next_dist_esm_build_templates_edge-wrapper_05a3tor.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "entrypoint": "server/edge/chunks/0sg2_next_dist_esm_build_templates_edge-wrapper_05a3tor.js",
+      "matchers": [
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?\\/dashboard(?:\\/((?:[^\\/#\\?]+?)(?:\\/(?:[^\\/#\\?]+?))*))?(\\\\.json)?[\\/#\\?]?$",
+          "originalSource": "/dashboard/:path*"
+        },
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?\\/login(\\\\.json)?[\\/#\\?]?$",
+          "originalSource": "/login"
+        },
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?\\/register(\\\\.json)?[\\/#\\?]?$",
+          "originalSource": "/register"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "vBw9c0qmhvwIMGHZliLjwU6VhYapMG4D77xN/tSYNzg=",
+        "__NEXT_PREVIEW_MODE_ID": "73ba5b1f323a37a83b7f8cd82a9bdd99",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "70d3efa8f91580253ff5f713c34450210d09d5ae496fbfbe2005e364758ef7a9",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "06d16aca558d9ba39a3988be26a066479cc1df31b18e664f6613c0d40d51b822"
+      }
+    }
+  },
+  "sortedMiddleware": [
+    "/"
+  ],
+  "functions": {}
+}
